@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Typer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Font for Hacker look -->
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>CYBER <span class="neon">TYPER</span></h1>
+            <p>Type the technical terms before time runs out!</p>
+        </header>
+
+        <!-- Game Info -->
+        <div class="game-info">
+            <div>Time: <span id="time">10</span>s</div>
+            <div>Score: <span id="score">0</span></div>
+            <div>High Score: <span id="high-score">0</span></div>
+        </div>
+
+        <!-- The Word to Type -->
+        <div class="word-display">
+            <h2 id="current-word">START</h2>
+        </div>
+
+        <!-- Input Field -->
+        <input type="text" id="word-input" placeholder="Start typing..." autofocus>
+
+        <!-- Game Over Message -->
+        <div id="message" class="message"></div>
+
+        <!-- Difficulty Settings -->
+        <div class="settings">
+            <label for="levels">Difficulty:</label>
+            <select id="levels">
+                <option value="5">Easy (5s)</option>
+                <option value="3" selected>Medium (3s)</option>
+                <option value="2">Hard (2s)</option>
+            </select>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

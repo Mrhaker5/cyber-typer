@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #111; /* Very dark grey */
+    color: #fff;
+    font-family: 'Share Tech Mono', monospace; /* Hacker font */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    background: #1f242d;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 238, 255, 0.2);
+    text-align: center;
+    width: 500px;
+    border: 1px solid #333;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.neon {
+    color: #0ef; /* Neon Blue */
+    text-shadow: 0 0 10px #0ef;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #aaa;
+}
+
+.word-display {
+    margin: 20px 0;
+}
+
+#current-word {
+    font-size: 3rem;
+    color: #0ef;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2rem;
+    border: 2px solid #333;
+    background-color: #222;
+    color: #fff;
+    border-radius: 5px;
+    outline: none;
+    text-align: center;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+input:focus {
+    border-color: #0ef;
+    box-shadow: 0 0 10px #0ef;
+}
+
+.message {
+    margin-top: 15px;
+    height: 30px;
+    font-size: 1.2rem;
+    color: #ff2d2d; /* Red for Game Over */
+    font-weight: bold;
+}
+
+.settings {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+select {
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 5px;
+    border-radius: 3px;
+}
